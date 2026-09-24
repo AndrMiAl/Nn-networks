@@ -21,7 +21,9 @@
 - Python;
 - Jupyter Notebook;
 - NumPy / Pandas;
-- библиотеки для визуализации и машинного обучения, используемые внутри конкретных ноутбуков.
+- Matplotlib;
+- scikit-learn;
+- SciPy.
 
 ## Как запустить
 
@@ -32,7 +34,7 @@
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-pip install jupyter
+pip install -r requirements.txt
 jupyter notebook
 ```
 
@@ -41,11 +43,15 @@ jupyter notebook
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\activate
-pip install jupyter
+pip install -r requirements.txt
 jupyter notebook
 ```
 
 После запуска выберите нужный `.ipynb` и выполняйте ячейки сверху вниз.
+
+## Зависимости
+
+Основные библиотеки, используемые в ноутбуках, перечислены в [`requirements.txt`](./requirements.txt). В Google Colab большая часть окружения уже доступна, поэтому для быстрого просмотра удобнее использовать ссылки выше.
 
 ## Назначение
 
