@@ -8,9 +8,11 @@
 
 ## Что находится в репозитории
 
-- `01-linear-regression-simple-nn.ipynb` — линейная регрессия и простая нейронная сеть;
-- `02-seminar-03.ipynb` — выполненное задание третьего семинара;
-- `03-exercise-04.ipynb` — выполненное четвёртое практическое задание.
+| Notebook | Содержание | Запуск |
+|---|---|---|
+| [`01-linear-regression-simple-nn.ipynb`](./01-linear-regression-simple-nn.ipynb) | Линейная регрессия и простая нейронная сеть | [Открыть в Colab](https://colab.research.google.com/github/AndrMiAl/ml-neural-networks-labs/blob/main/01-linear-regression-simple-nn.ipynb) |
+| [`02-seminar-03.ipynb`](./02-seminar-03.ipynb) | Выполненное задание третьего семинара | [Открыть в Colab](https://colab.research.google.com/github/AndrMiAl/ml-neural-networks-labs/blob/main/02-seminar-03.ipynb) |
+| [`03-exercise-04.ipynb`](./03-exercise-04.ipynb) | Выполненное четвёртое практическое задание | [Открыть в Colab](https://colab.research.google.com/github/AndrMiAl/ml-neural-networks-labs/blob/main/03-exercise-04.ipynb) |
 
 Ноутбуки сохранены вместе с результатами выполнения, поэтому основные графики и выводы можно посмотреть прямо на GitHub.
 
